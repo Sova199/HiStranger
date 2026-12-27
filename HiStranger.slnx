@@ -1,3 +1,18 @@
 <Solution>
-  <Project Path="HiStranger.csproj" />
+  <Folder Name="/Domain/">
+    <Project Path="Domain.Entities/Domain.Entities.csproj" Id="94ee32fe-d6f3-453a-b578-25691f3f5890" />
+  </Folder>
+  <Folder Name="/Hosts/">
+    <Project Path="HiStranger/HiStranger.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure.EntityFramework/Infrastructure.EntityFramework.csproj" Id="f63c6c35-e8b5-4557-8f9d-e475bd5c6443" />
+    <Project Path="Infrastructure.Repositories.Implementations/Infrastructure.Repositories.Implementations.csproj" Id="a596079d-ea0f-450c-b6ec-4b7c7473543e" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="Services.Abstractions/Services.Abstractions.csproj" Id="fc13fdc4-c5e3-45dc-8e36-eb2f26144e6a" />
+    <Project Path="Services.Contracts/Services.Contracts.csproj" Id="a8947620-a3a1-439a-9945-5b9bc46f478d" />
+    <Project Path="Services.Implementations/Services.Implementations.csproj" Id="5974d931-e92c-48b2-b790-81226959c8a5" />
+    <Project Path="Services.Repositories.Abstractions/Services.Repositories.Abstractions.csproj" Id="bf2c8553-4f4c-46fd-86c7-b4137870fc30" />
+  </Folder>
 </Solution>
